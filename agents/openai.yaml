@@ -1,0 +1,7 @@
+interface:
+  display_name: "Inflight Space Claim"
+  short_description: "Safe in-flight cleanup of scratch and intermediates during runs"
+  default_prompt: "Use $inflight-space-claim to manage scratch, checkpoints, and disk headroom safely during this workload."
+
+policy:
+  allow_implicit_invocation: true
